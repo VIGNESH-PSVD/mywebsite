@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./vignesh.css">
+</head>
+<body>
+
+<header>
+  <h1>MyPortfolio</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Hi, I'm VIGNESH a Web Developer</h2>
+  <p>Highly motivated and detail-oriented Web Developer with strong skills in HTML, CSS, JavaScript, and responsive front-end development. Experienced in creating modern, user-friendly, and visually appealing websites with clean code and optimized performance. Passionate about UI/UX design, problem-solving, and building interactive web applications. Committed to continuous learning, improving technical skills, and delivering high-quality digital experiences.</p>
+  <a class="btn" href="#projects">Explore My Work</a>
+</section>
+
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <img src="./vicky.jpg" alt="My Photo">
+    <p>
+      Enthusiastic and dedicated Java Full Stack Developer with a strong foundation in Core Java, JDBC, JSP, Servlets, Spring Boot, HTML, CSS, JavaScript, and MySQL. Skilled in building dynamic web applications, designing REST APIs, and working with MVC architecture. Proficient in both front-end and back-end development, with hands-on experience through academic projects and personal practice.
+
+A quick learner with good problem-solving abilities, strong debugging skills, and a passion for developing clean, efficient, and scalable applications. Looking for an opportunity to apply technical skills, contribute to real-time projects, and grow as a full stack developer in a collaborative environment..
+    </p>
+  </div>
+</section>
+  <section id="skills" class="skills-section">
+  <h2 class="title">My Skills</h2>
+
+  <div class="skills-box">
+
+    <div class="skill-card">
+      <span class="skill-icon">⚡</span>
+      <h3>HTML5</h3>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🎨</span>
+      <h3>CSS3</h3>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">🧠</span>
+      <h3>JavaScript</h3>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">⚛️</span>
+      <h3>React JS</h3>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">☕</span>
+      <h3>Java</h3>
+    </div>
+
+    <div class="skill-card">
+      <span class="skill-icon">💾</span>
+      <h3>MySQL</h3>
+    </div>
+
+  </div>
+</section>
+
+</section>
+
+<section class="section" id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <img src="https://picsum.photos/seed/p1/400/250" alt="project1">
+      <h3>Portfolio Website</h3>
+      <p>Modern, responsive personal portfolio website.</p>
+    </div>
+    <div class="project">
+      <img src="https://picsum.photos/seed/p2/400/250" alt="project2">
+      <h3>cloud</h3>
+      <p>cloud based multimedia content protection system</p>
+    </div>
+    <div class="project">
+      <img src="https://picsum.photos/seed/p3/400/250" alt="project3">
+      <h3>Chess Game</h3>
+      <p>A web-based chess game build using HTML,CSS and JS with interactive gameplay and move validation</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Me</h2>
+  <form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+<footer>
+  <p>&copy;www.vickypsvignesh@email.com| All Rights Reserved</p>
+</footer>
+
+
+<script>
+  function sendMessage(e){
+    e.preventDefault();
+    alert("Your message has been sent!");
+  }
+</script>
+
+</body>
+</html>
